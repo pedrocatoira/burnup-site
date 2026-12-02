@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Burn-up for Jira: know when your Epic will finish</title>
-<meta name="description" content="A burn-up chart for any Jira Epic or release: scope, done, a forecast at your weekly capacity, an ideal line to your deadline, and a predicted end date.">
+<title>Burn-up for Jira: forecast when every Epic and release will ship</title>
+<meta name="description" content="Burn-up charts for Jira Epics and releases. See scope, progress and a forecast at your weekly capacity, the predicted ship date, and whether you will hit your deadline. Scrum and Kanban.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
@@ -28,15 +28,22 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
-      <h1 id="hero-title">Know when your Epic will finish.</h1>
-      <p class="lede">A burn-up chart for any Jira Epic or release. See scope, work done, a forecast at your weekly capacity and a predicted end date, and whether that beats your deadline.</p>
+      <p class="eyebrow">Burn-up charts for Jira Epics and releases</p>
+      <h1 id="hero-title">Know when it will ship.</h1>
+      <p class="lede">Pick any Epic or release and get a burn-up chart built from your real Jira history: scope, work done, a forecast at your team’s weekly capacity, the predicted ship date, and whether it beats your deadline.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://marketplace.atlassian.com/search?query=Burn-up%20for%20Jira">Start a 30-day free trial</a>
-        <a class="btn btn-ghost" href="docs.html">Read the docs</a>
+        <a class="btn btn-ghost" href="#epics-and-releases">See how it works</a>
       </div>
-      <p class="fine">Free for teams of up to 10 users. Jira Cloud only.</p>
+      <ul class="proof" aria-label="At a glance">
+        <li>Epics and releases</li>
+        <li>Scrum and Kanban</li>
+        <li>Read-only</li>
+        <li>Runs on Atlassian</li>
+        <li>Free up to 10 users</li>
+      </ul>
 
-      <div class="chart" role="img" aria-label="Example burn-up chart: scope in red rising from 42 to 58 issues, done in green rising from 1 to 34, a blue dashed forecast reaching scope in the week of Nov 30, a grey ideal line to the Nov 23 deadline, so the Epic is predicted to finish one week late.">
+      <div class="chart" role="img" aria-label="Example burn-up chart for a release: scope in red rising from 42 to 58 issues, done in green rising from 1 to 34, a blue dashed forecast reaching scope in the week of Nov 30, a grey ideal line to the Nov 23 deadline, so the release is predicted to finish one week late.">
         <div class="chart-scroll">
           <svg viewBox="0 0 900 345" aria-hidden="true">
             <line class="grid" x1="60" x2="850" y1="310" y2="310"/><text class="lbl" x="48" y="314" text-anchor="end">0</text><line class="grid" x1="60" x2="850" y1="270" y2="270"/><text class="lbl" x="48" y="274" text-anchor="end">10</text><line class="grid" x1="60" x2="850" y1="230" y2="230"/><text class="lbl" x="48" y="234" text-anchor="end">20</text><line class="grid" x1="60" x2="850" y1="190" y2="190"/><text class="lbl" x="48" y="194" text-anchor="end">30</text><line class="grid" x1="60" x2="850" y1="150" y2="150"/><text class="lbl" x="48" y="154" text-anchor="end">40</text><line class="grid" x1="60" x2="850" y1="110" y2="110"/><text class="lbl" x="48" y="114" text-anchor="end">50</text><line class="grid" x1="60" x2="850" y1="70" y2="70"/><text class="lbl" x="48" y="74" text-anchor="end">60</text><line class="grid" x1="60" x2="850" y1="30" y2="30"/><text class="lbl" x="48" y="34" text-anchor="end">70</text>
@@ -68,29 +75,71 @@
     </div>
   </section>
 
+  <section class="band" id="epics-and-releases" aria-labelledby="levels-title">
+    <div class="wrap">
+      <h2 id="levels-title">One forecast for the feature. One for the release.</h2>
+      <p class="intro">Teams plan in Epics and ship in releases. Burn-up for Jira charts both, with the same rules, so the date you give for a feature and the date you give for the release come from the same data.</p>
+      <div class="levels">
+        <article class="level">
+          <p class="level-tag">For Epics</p>
+          <h3>Will this feature land on time?</h3>
+          <p>A Burn-up panel sits on every Epic. Product and engineering managers open it to see how the feature is tracking, how much the scope has grown, and the week it is likely to be done.</p>
+          <ul class="ticks">
+            <li>Counts the Epic’s child issues</li>
+            <li>Issues moved out of the Epic drop out in the week they left</li>
+            <li>Settings saved per Epic, so everyone sees the same chart</li>
+          </ul>
+        </article>
+        <article class="level">
+          <p class="level-tag">For releases</p>
+          <h3>Can we still ship this version on the date?</h3>
+          <p>A Burn-up page in each project lets release managers and product owners pick any release and forecast it across every issue with that fix version, whatever Epic it belongs to.</p>
+          <ul class="ticks">
+            <li>Release picker, unreleased versions first</li>
+            <li>Forecast across all the issues in the release</li>
+            <li>Built for go/no-go, scope cuts and release notes timing</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 id="why-title">Why a burn-up, not a burndown</h2>
+      <p class="intro">A burndown shows only the work left, so when scope grows the line just stops falling, and you can’t tell whether the team slowed down or the target moved. A burn-up draws scope and done as two separate lines. Scope creep and slow delivery look different, and the conversation gets honest.</p>
+      <dl class="questions">
+        <div><dt>“When will it ship?”</dt><dd>The forecast climbs at your weekly capacity until it meets today’s scope. The predicted week is marked on the chart.</dd></div>
+        <div><dt>“Are we on track for the deadline?”</dt><dd>Add a deadline and the summary says On track or Late by N weeks, with an ideal line to compare against.</dd></div>
+        <div><dt>“What would it take to make the date?”</dt><dd>See the capacity you planned, the last six weeks’ actual average, and the capacity the deadline needs, side by side.</dd></div>
+        <div><dt>“Is the scope growing faster than we finish?”</dt><dd>Two lines make it obvious. Every issue counts from the day it was created, so growth shows in the week it happened.</dd></div>
+      </dl>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="how-title">
     <div class="wrap">
-      <h2 id="how-title">From Epic to forecast in four steps</h2>
-      <p class="intro">No spreadsheet and no copies of your issues. The chart is built from your Jira history, so it is always true to what happened.</p>
+      <h2 id="how-title">From question to forecast in under a minute</h2>
+      <p class="intro">No spreadsheet, no exports, no copies of your issues. The chart replays each issue’s Jira history, so it shows what actually happened.</p>
       <ol class="steps">
-        <li><h3>Open an Epic or release</h3><p>Use the Burn-up panel on any Epic, or pick a release from the Burn-up page in your project.</p></li>
-        <li><h3>Choose a metric</h3><p>Count issues (throughput) or story points. Pick one per chart.</p></li>
-        <li><h3>Enter your weekly capacity</h3><p>Add a start date and a deadline if you have them. Hints show what your team actually finished lately.</p></li>
-        <li><h3>Read the forecast</h3><p>See the predicted end date, and whether you are on track or late. Copy the chart as an image to share it.</p></li>
+        <li><h3>Open an Epic or a release</h3><p>Use the Burn-up panel on any Epic, or choose Burn-up in the project sidebar and pick a release.</p></li>
+        <li><h3>Choose a metric</h3><p>Count issues (throughput) or story points. No story points? Throughput works out of the box.</p></li>
+        <li><h3>Enter weekly capacity</h3><p>Add a start date and a deadline if you have them. Hints show what your team actually finished lately.</p></li>
+        <li><h3>Share the answer</h3><p>Read the predicted ship date, then copy the chart as an image for Slack, email or the status deck.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="band alt" aria-labelledby="features-title">
     <div class="wrap">
-      <h2 id="features-title">Built to answer one question: when will this finish?</h2>
+      <h2 id="features-title">Accurate where other charts cut corners</h2>
       <dl class="features">
-        <div><dt>Built from your history</dt><dd>The app replays each issue’s changelog, so reopened issues, work finished before the start date and issues removed from the Epic all show in the right week.</dd></div>
-        <div><dt>Scrum and Kanban</dt><dd>Capacity is always per week, so the same chart works for sprints, flow and anything in between.</dd></div>
-        <div><dt>Predicted end date</dt><dd>The forecast climbs at your planned capacity until it meets today’s scope, and the end date is marked on the chart.</dd></div>
-        <div><dt>Ideal line to the deadline</dt><dd>Set a deadline and see the straight line you would need to follow, plus the capacity that would hit it.</dd></div>
-        <div><dt>Planned, observed and needed</dt><dd>Compare the capacity you planned, the last six weeks’ average and what the deadline demands, side by side.</dd></div>
-        <div><dt>Copy as an image</dt><dd>One click copies the chart as a PNG for Slack, email or a slide. Download PNG is there too.</dd></div>
+        <div><dt>Built from your history</dt><dd>Reopened issues, work finished before the start date, and issues moved out of an Epic or release all land in the right week.</dd></div>
+        <div><dt>Scrum and Kanban</dt><dd>Capacity is always per week, so it works for sprints, continuous flow and anything in between. No sprints required.</dd></div>
+        <div><dt>Won’t Do and Duplicate handled</dt><dd>Closed-without-doing work stays in scope and counts as done, so cutting scope moves the forecast the way it should.</dd></div>
+        <div><dt>Ready for the status update</dt><dd>One click copies a crisp PNG with the legend, summary and a timestamp. Download PNG is there too.</dd></div>
+        <div><dt>Admin control</dt><dd>Choose the story points field and which issue types count, site-wide or per project. Sub-tasks are left out by default.</dd></div>
+        <div><dt>Big backlogs welcome</dt><dd>Epics and releases with thousands of issues are built in the background, up to 20,000 issues.</dd></div>
       </dl>
     </div>
   </section>
@@ -98,7 +147,7 @@
   <section class="band" id="pricing" aria-labelledby="pricing-title">
     <div class="wrap">
       <h2 id="pricing-title">Pricing</h2>
-      <p class="intro">Per user per month, billed by Atlassian through the Marketplace. Every plan includes every feature and a 30-day free trial.</p>
+      <p class="intro">Every feature on every plan, with a 30-day free trial. Billed by Atlassian through the Marketplace, per user on your Jira site. A 50-user site pays $37.50 a month.</p>
       <table class="price-table">
         <caption class="note" style="caption-side: bottom; text-align: left; padding-top: 12px">Prices in US dollars. Annual billing is available through the Marketplace.</caption>
         <thead><tr><th scope="col">Users on your Jira site</th><th scope="col">Price per user, per month</th></tr></thead>
@@ -119,11 +168,38 @@
     <div class="wrap">
       <h2 id="trust-title">Your Jira data stays in Jira</h2>
       <div class="trust">
-        <div><h3>Runs on Atlassian</h3><p>Built on Atlassian Forge. We run no servers and the app sends nothing outside Atlassian.</p></div>
-        <div><h3>Read-only</h3><p>The app can read your Jira work but never changes it. It asks for two permissions only: <code>read:jira-work</code> and <code>storage:app</code>.</p></div>
+        <div><h3>Runs on Atlassian</h3><p>Built on Atlassian Forge. We run no servers, and the app sends nothing outside Atlassian. Data stays in your Jira site’s region.</p></div>
+        <div><h3>Read-only</h3><p>The app reads your Jira work but never changes it. It asks for two permissions only: <code>read:jira-work</code> and <code>storage:app</code>.</p></div>
         <div><h3>Your permissions apply</h3><p>Charts are built as the person viewing them, so nobody sees an issue that Jira hides from them.</p></div>
       </div>
       <p style="margin-top: 32px"><a href="security.html">Read how the app handles data</a></p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Questions teams ask</h2>
+      <div class="faq">
+        <details><summary>Does it work for releases as well as Epics?</summary><p>Yes. Every Epic gets a Burn-up panel, and each project gets a Burn-up page where you pick a release. A release chart covers every issue with that fix version in the project, whichever Epic it belongs to.</p></details>
+        <details><summary>Do we need story points?</summary><p>No. Choose throughput to count issues. If you do estimate, pick story points instead; unestimated issues are counted as you choose in settings and flagged on the chart.</p></details>
+        <details><summary>We use Kanban. Will it fit?</summary><p>Yes. Capacity is per week, not per sprint, so the forecast works the same on Scrum and Kanban boards.</p></details>
+        <details><summary>Does it work with team-managed projects?</summary><p>Yes. Company-managed and team-managed projects are both supported, including the team-managed “Story point estimate” field.</p></details>
+        <details><summary>How up to date is the chart?</summary><p>It is built from Jira when you open it, and kept for up to 15 minutes so it loads fast. Refresh data reads Jira again at any time.</p></details>
+        <details><summary>Can it change our issues?</summary><p>No. The app is read-only: it has no permission to create, edit or delete anything in Jira.</p></details>
+        <details><summary>Is there a Data Center or Server version?</summary><p>No. Burn-up for Jira is for Jira Cloud only.</p></details>
+      </div>
+      <p style="margin-top: 24px"><a href="docs.html">Read the full docs</a> or <a href="support.html">ask us a question</a>.</p>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Stop guessing the ship date.</h2>
+      <p>Install Burn-up for Jira and chart your next Epic or release today. Free for teams of up to 10 users.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://marketplace.atlassian.com/search?query=Burn-up%20for%20Jira">Start a 30-day free trial</a>
+        <a class="btn btn-ghost" href="docs.html">Read the docs</a>
+      </div>
     </div>
   </section>
 </main>
