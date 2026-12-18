@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pedrocatoira.github.io/burnup-site/sitemap.xml
